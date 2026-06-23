@@ -12,7 +12,7 @@ repo init -u https://android.googlesource.com/kernel/manifest.git -b common-andr
 ```
 Then use a command like this to clone the local manifest at the root of your local repository:
 ```
-git clone https://github.com/mt6897-devs/kernel_manifest .repo/local_manifests
+git clone https://github.com/Adarsh0127-Elite/kernel_manifest .repo/local_manifests
 ```
 Then to sync up:
 ```
